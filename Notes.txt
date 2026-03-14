@@ -1,1 +1,2 @@
 This is the project notes file.
+Bug fix applied to project
